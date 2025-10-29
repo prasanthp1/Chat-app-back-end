@@ -1,0 +1,10 @@
+.scrollbar::-webkit-scrollbar {
+  width: 10px;
+}
+.scrollbar::-webkit-scrollbar-track {
+  background-color: oklch(93.168% 0.02264 260.778);
+}
+
+.scroll-bar::-webkit-scrollbar{
+   visibility: hidden;
+}
